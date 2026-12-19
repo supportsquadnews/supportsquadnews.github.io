@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "updated_at",
+    "articles"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "articles": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source",
+          "author",
+          "source_url",
+          "category",
+          "license",
+          "image_url",
+          "relevance_score",
+          "translation",
+          "published_at",
+          "expires_at",
+          "collected_at",
+          "title_en",
+          "title_ar",
+          "summary_en",
+          "summary_ar"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{24}$"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "author": {
+            "type": "string",
+            "maxLength": 140
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://",
+            "maxLength": 600
+          },
+          "category": {
+            "enum": [
+              "ai",
+              "security",
+              "dev",
+              "data",
+              "hardware",
+              "tech"
+            ]
+          },
+          "license": {
+            "enum": [
+              "by",
+              "by-sa"
+            ]
+          },
+          "image_url": {
+            "const": "topics.webp"
+          },
+          "relevance_score": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "translation": {
+            "enum": [
+              "machine",
+              "edited"
+            ]
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "collected_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "title_en": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 230,
+            "pattern": "[A-Za-z]"
+          },
+          "title_ar": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 230,
+            "pattern": "[ء-ي]{2}"
+          },
+          "summary_en": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 390,
+            "pattern": "[A-Za-z]"
+          },
+          "summary_ar": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 390,
+            "pattern": "[ء-ي]{2}"
+          }
+        }
+      }
+    }
+  }
+}

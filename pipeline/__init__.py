@@ -1,0 +1,1 @@
+"""Support Squad News."""

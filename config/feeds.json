@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Chrome for Developers",
+    "url": "https://developer.chrome.com/blog/feed.xml",
+    "host": "developer.chrome.com",
+    "fallback": "dev",
+    "authority": 10,
+    "terms": "https://developers.google.com/terms/site-policies",
+    "license": "by"
+  },
+  {
+    "name": "It's FOSS",
+    "url": "https://itsfoss.com/news/rss/",
+    "host": "itsfoss.com",
+    "fallback": "tech",
+    "authority": 6,
+    "terms": "https://itsfoss.com/copyright/",
+    "license": "by-sa"
+  },
+  {
+    "name": "Kubernetes",
+    "url": "https://kubernetes.io/feed.xml",
+    "host": "kubernetes.io",
+    "fallback": "dev",
+    "authority": 9,
+    "terms": "https://github.com/kubernetes/website/blob/main/LICENSE",
+    "license": "by"
+  },
+  {
+    "name": "EFF",
+    "url": "https://www.eff.org/rss/updates.xml",
+    "host": "www.eff.org",
+    "fallback": null,
+    "authority": 8,
+    "terms": "https://www.eff.org/copyright",
+    "license": "by"
+  },
+  {
+    "name": "Our World in Data",
+    "url": "https://ourworldindata.org/atom.xml",
+    "host": "ourworldindata.org",
+    "fallback": null,
+    "authority": 9,
+    "terms": "https://ourworldindata.org/how-to-use-our-world-in-data",
+    "license": "by"
+  },
+  {
+    "name": "Fedora Magazine",
+    "url": "https://fedoramagazine.org/feed/",
+    "host": "fedoramagazine.org",
+    "fallback": "tech",
+    "authority": 8,
+    "terms": "https://fedoramagazine.org/terms-and-conditions/",
+    "license": "by-sa"
+  }
+]
