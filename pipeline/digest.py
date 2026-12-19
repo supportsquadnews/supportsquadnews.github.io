@@ -94,7 +94,7 @@ def payload(picks, site):
                 "color": 0xFB2143,
                 "description": (
                     CATEGORIES[category] + "\n"
-                    + f"[{credit}]({url}) · [CC {license.upper()} 4.0]"
+                    + f"[{credit}]({url}) · [Source details]"
                     + f"(https://creativecommons.org/licenses/{license}/4.0/)"
                 ),
                 "thumbnail": {"url": f"{site}/discord-thumb-{category}.jpg"},
@@ -114,7 +114,7 @@ def post(url, body):
         },
     )
     try:
-        with build_opener(NoRedirect).open(request, timeout=15) as response:
+        with build_opener(NoRedirect).open(request, timeout=40) as response:
             if not 200 <= response.status < 300:
                 raise OSError()
     except Exception:  # noqa: BLE001 - never expose webhook request details
