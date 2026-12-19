@@ -35,15 +35,16 @@ def plan(rows, previous, now, hour):
         if parse_date(r["published_at"]) <= now < parse_date(r["expires_at"])
     ]
     seen = set(previous.get("ids", [])) & {r["id"] for r in active}
-    picks = {}
-    for r in sorted(active, key=lambda r: rank(r, now), reverse=True):
-        if r["id"] not in seen:
-            picks.setdefault(r["category"], r)
-    if not picks:
+    pick = next(
+        (r for r in sorted(active, key=lambda r: rank(r, now), reverse=True)
+         if r["id"] not in seen),
+        None,
+    )
+    if pick is None:
         return None
-    return list(picks.values()), {
+    return [pick], {
         "day": day,
-        "ids": sorted(seen | {r["id"] for r in picks.values()}),
+        "ids": sorted(seen | {pick["id"]}),
     }
 
 
@@ -53,35 +54,51 @@ def safe(text):
     )
 
 
+def clipped(text, maximum):
+    escaped = safe(text)
+    if len(escaped) <= maximum:
+        return escaped
+    return escaped[: maximum - 1].rstrip("\\") + "…"
+
+
 def payload(picks, site):
-    fields = []
-    for r in picks:
-        credit = safe(r["author"] or r["source"])
-        if r["source"] == "Fedora Magazine":
-            credit = "By " + credit + " from Fedora Magazine"
-        elif r["author"]:
-            credit += " · " + safe(r["source"])
-        url = r["source_url"].replace("(", "%28").replace(")", "%29")
-        license = r["license"]
-        value = f"[{safe(r['title_en'])}]({url})\n{safe(r['title_ar'])}\n{credit} · [CC {license.upper()} 4.0](https://creativecommons.org/licenses/{license}/4.0/)"
-        if len(value) <= 890:
-            fields.append({"name": CATEGORIES[r["category"]], "value": value})
-    if len(fields) != len(picks):
-        raise ValueError("Invalid message size")
+    if len(picks) != 1:
+        raise ValueError("A Discord message must contain exactly one story")
+    r = picks[0]
+    category = r["category"]
+    credit = safe(r["author"] or r["source"])
+    if r["source"] == "Fedora Magazine":
+        credit = "By " + credit + " from Fedora Magazine"
+    elif r["author"]:
+        credit += " · " + safe(r["source"])
+    url = r["source_url"].replace("(", "%28").replace(")", "%29")
+    license = r["license"]
+    sections = []
+    for lang, label in (("en", "English"), ("ar", "العربية")):
+        title = clipped(r[f"title_{lang}"], 350)
+        summary = clipped(r[f"summary_{lang}"], 600)
+        sections.append({"name": label, "value": f"**{title}**\n{summary}", "inline": False})
+    sections.append({
+        "name": "News platform • المنصة الإخبارية",
+        "value": f"[{site}]({site}/)",
+        "inline": False,
+    })
     return {
         "username": "Support Squad News",
         "avatar_url": site + "/dark.png",
         "allowed_mentions": {"parse": []},
         "embeds": [
             {
-                "title": "Support Squad News • موجز اليوم",
+                "title": "Support Squad News",
                 "url": site + "/",
                 "color": 0xFB2143,
-                "description": "[Read the news • تصفّح الأخبار]("
-                + site
-                + "/)\nترجمات غير رسمية من سبورت سكواد بمساعدة الترجمة الآلية، ولا تمثل الناشرين أو المؤلفين.",
-                "fields": fields,
-                "footer": {"text": "Your PC Crew, Always on Duty"},
+                "description": (
+                    CATEGORIES[category] + "\n"
+                    + f"[{credit}]({url}) · [CC {license.upper()} 4.0]"
+                    + f"(https://creativecommons.org/licenses/{license}/4.0/)"
+                ),
+                "thumbnail": {"url": f"{site}/discord-thumb-{category}.jpg"},
+                "fields": sections,
             }
         ],
     }
