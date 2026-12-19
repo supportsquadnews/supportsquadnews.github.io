@@ -20,7 +20,7 @@ from pipeline.core import (
     stamp,
     validate,
 )
-from pipeline.digest import deliver, plan
+from pipeline.digest import deliver, payload, plan
 from pipeline.news import atomic, select, update
 
 NOW = datetime(2026, 1, 10, 15, tzinfo=UTC)
@@ -184,7 +184,23 @@ class Pipeline(unittest.TestCase):
         self.assertFalse(run(dict(env, DISCORD_WEBHOOK_URL="")))
         self.assertFalse(run(env, NOW - timedelta(seconds=1)))
         self.assertTrue(run(env))
-        self.assertEqual(len(sender.call_args.args[1]["embeds"][0]["fields"]), 2)
+        body = sender.call_args.args[1]
+        self.assertEqual(body["allowed_mentions"], {"parse": []})
+        self.assertEqual(len(body["embeds"]), 1)
+        embed = body["embeds"][0]
+        self.assertEqual(len(state["ids"]), 1)
+        chosen = next(row for row in rows if row["id"] == state["ids"][0])
+        self.assertEqual([f["name"] for f in embed["fields"]], [
+            "English", "العربية", "News platform • المنصة الإخبارية",
+        ])
+        self.assertIn(chosen["title_en"], embed["fields"][0]["value"])
+        self.assertIn(chosen["title_ar"], embed["fields"][1]["value"])
+        self.assertIn(env["SITE_URL"], embed["fields"][-1]["value"])
+        self.assertEqual(embed["thumbnail"]["url"],
+                         f"{env['SITE_URL']}/discord-thumb-{chosen['category']}.jpg")
+        self.assertNotIn("footer", embed)
+        with self.assertRaises(ValueError):
+            payload(rows, env["SITE_URL"])
         self.assertFalse(run(env))
         sender.assert_called_once()
         self.assertEqual(len(plan(rows, state, NOW + timedelta(days=1), 18)[0]), 1)
@@ -194,3 +210,12 @@ class Pipeline(unittest.TestCase):
             run(env)
         self.assertFalse(run(env))
         self.assertFalse(plan([sample(age=7)], {}, NOW, 18))
+
+    def test_digest_field_limits_and_mentions(self):
+        row = sample()
+        row["title_en"] = "@everyone " + "*" * 215
+        row["summary_en"] = "@here " + "_" * 380
+        body = payload([row], "https://example.org/news")
+        self.assertEqual(body["allowed_mentions"], {"parse": []})
+        self.assertTrue(all(len(f["value"]) <= 1024 for f in body["embeds"][0]["fields"]))
+        self.assertIn(r"\@everyone", body["embeds"][0]["fields"][0]["value"])
