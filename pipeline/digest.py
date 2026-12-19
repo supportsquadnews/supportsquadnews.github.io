@@ -65,24 +65,19 @@ def payload(picks, site):
     if len(picks) != 1:
         raise ValueError("A Discord message must contain exactly one story")
     r = picks[0]
+    site = site.rstrip("/")
     category = r["category"]
-    credit = safe(r["author"] or r["source"])
+    credit = r["author"] or r["source"]
     if r["source"] == "Fedora Magazine":
         credit = "By " + credit + " from Fedora Magazine"
     elif r["author"]:
-        credit += " · " + safe(r["source"])
-    url = r["source_url"].replace("(", "%28").replace(")", "%29")
-    license = r["license"]
+        credit += " · " + r["source"]
+    published = parse_date(r["published_at"]).astimezone(RIYADH).strftime("%d %b %Y")
     sections = []
     for lang, label in (("en", "English"), ("ar", "العربية")):
         title = clipped(r[f"title_{lang}"], 350)
         summary = clipped(r[f"summary_{lang}"], 600)
-        sections.append({"name": label, "value": f"**{title}**\n{summary}", "inline": False})
-    sections.append({
-        "name": "News platform • المنصة الإخبارية",
-        "value": f"[{site}]({site}/)",
-        "inline": False,
-    })
+        sections.append(f"## {label}\n**{title}**\n\n{summary}")
     return {
         "username": "Support Squad News",
         "avatar_url": site + "/dark.png",
@@ -92,13 +87,10 @@ def payload(picks, site):
                 "title": "Support Squad News",
                 "url": site + "/",
                 "color": 0xFB2143,
-                "description": (
-                    CATEGORIES[category] + "\n"
-                    + f"[{credit}]({url}) · [Source details]"
-                    + f"(https://creativecommons.org/licenses/{license}/4.0/)"
-                ),
-                "thumbnail": {"url": f"{site}/discord-thumb-{category}.jpg"},
-                "fields": sections,
+                "author": {"name": credit[:256], "url": r["source_url"]},
+                "description": CATEGORIES[category] + "\n\n" + "\n\n".join(sections),
+                "image": {"url": f"{site}/discord-thumb-{category}.jpg"},
+                "footer": {"text": f"Your PC Crew, Always on Duty · {published}"},
             }
         ],
     }
