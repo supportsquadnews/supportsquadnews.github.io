@@ -1,0 +1,33 @@
+name: First Discord delivery
+on:
+  workflow_dispatch:
+concurrency:
+  group: support-squad-news
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  digest:
+    if: github.ref == 'refs/heads/main' && vars.DISCORD_ENABLED == 'true' && vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Deliver today once without mentions
+        env:
+          DISCORD_ENABLED: ${{ vars.DISCORD_ENABLED }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DIGEST_HOUR: ${{ vars.DIGEST_HOUR }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python -m pipeline.digest
