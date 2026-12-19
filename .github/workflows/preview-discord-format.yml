@@ -1,0 +1,64 @@
+name: Preview revised Discord format once
+on:
+  workflow_dispatch:
+concurrency:
+  group: support-squad-news
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main' && vars.DISCORD_ENABLED == 'true' && vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Send one revised story without mentions
+        env:
+          DISCORD_ENABLED: ${{ vars.DISCORD_ENABLED }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DIGEST_HOUR: '0'
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from datetime import UTC, datetime
+          from pipeline.core import DATA, validate
+          from pipeline.digest import RIYADH, STATE, deliver, post, reserve
+          now = datetime.now(UTC)
+          data = json.loads(DATA.read_text('utf8'))
+          validate(data, now, active=False)
+          previous = json.loads(STATE.read_text('utf8')) if STATE.exists() else {}
+          marker = 'bilingual-format-2026-12-19'
+          if previous.get('manual_preview') == marker:
+              print('Preview already reserved. No repeat.')
+              raise SystemExit(0)
+          def save(result):
+              reservation = dict(previous)
+              reservation['day'] = previous.get('day') or now.astimezone(RIYADH).date().isoformat()
+              reservation['ids'] = result['ids']
+              reservation['manual_preview'] = marker
+              reserve(reservation)
+          def send_checked(hook, body):
+              assert body['allowed_mentions'] == {'parse': []}
+              assert len(body['embeds']) == 1
+              embed = body['embeds'][0]
+              assert len(embed['fields']) == 3
+              assert 'CC BY' not in embed['description']
+              assert embed['thumbnail']['url'].startswith(os.environ['SITE_URL'])
+              post(hook, body)
+          sent = deliver(os.environ, data['articles'], {'ids': previous.get('ids', [])}, now, save=save, send=send_checked)
+          print('Sent revised preview' if sent else 'No new story available')
+          PY
