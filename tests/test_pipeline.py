@@ -14,13 +14,14 @@ from pipeline.core import (
     clean,
     duplicate,
     identity,
+    parse_date,
     records,
     safe_url,
     similar,
     stamp,
     validate,
 )
-from pipeline.digest import deliver, payload, plan
+from pipeline.digest import RIYADH, deliver, payload, plan
 from pipeline.news import atomic, select, update
 
 NOW = datetime(2026, 1, 10, 15, tzinfo=UTC)
@@ -190,17 +191,22 @@ class Pipeline(unittest.TestCase):
         embed = body["embeds"][0]
         self.assertEqual(len(state["ids"]), 1)
         chosen = next(row for row in rows if row["id"] == state["ids"][0])
-        self.assertEqual([f["name"] for f in embed["fields"]], [
-            "English", "العربية", "News platform • المنصة الإخبارية",
-        ])
-        self.assertIn(chosen["title_en"], embed["fields"][0]["value"])
-        self.assertIn(chosen["title_ar"], embed["fields"][1]["value"])
-        self.assertIn(env["SITE_URL"], embed["fields"][-1]["value"])
-        self.assertEqual(embed["thumbnail"]["url"],
+        self.assertIn("## English", embed["description"])
+        self.assertIn("## العربية", embed["description"])
+        self.assertIn(chosen["title_en"], embed["description"])
+        self.assertIn(chosen["title_ar"], embed["description"])
+        self.assertEqual(embed["url"], env["SITE_URL"] + "/")
+        self.assertEqual(embed["image"]["url"],
                          f"{env['SITE_URL']}/discord-thumb-{chosen['category']}.jpg")
+        self.assertNotIn("thumbnail", embed)
+        self.assertNotIn("fields", embed)
+        self.assertNotIn("Source details", embed["description"])
         self.assertNotIn("CC BY", embed["description"])
-        self.assertIn("https://creativecommons.org/licenses/", embed["description"])
-        self.assertNotIn("footer", embed)
+        self.assertEqual(embed["author"]["url"], chosen["source_url"])
+        self.assertEqual(embed["footer"]["text"],
+                         "Your PC Crew, Always on Duty · " +
+                         parse_date(chosen["published_at"]).astimezone(RIYADH).strftime("%d %b %Y"))
+        self.assertNotIn("timestamp", embed)
         with self.assertRaises(ValueError):
             payload(rows, env["SITE_URL"])
         self.assertFalse(run(env))
@@ -219,5 +225,5 @@ class Pipeline(unittest.TestCase):
         row["summary_en"] = "@here " + "_" * 380
         body = payload([row], "https://example.org/news")
         self.assertEqual(body["allowed_mentions"], {"parse": []})
-        self.assertTrue(all(len(f["value"]) <= 1024 for f in body["embeds"][0]["fields"]))
-        self.assertIn(r"\@everyone", body["embeds"][0]["fields"][0]["value"])
+        self.assertLessEqual(len(body["embeds"][0]["description"]), 2048)
+        self.assertIn(r"\@everyone", body["embeds"][0]["description"])
