@@ -198,6 +198,8 @@ class Pipeline(unittest.TestCase):
         self.assertIn(env["SITE_URL"], embed["fields"][-1]["value"])
         self.assertEqual(embed["thumbnail"]["url"],
                          f"{env['SITE_URL']}/discord-thumb-{chosen['category']}.jpg")
+        self.assertNotIn("CC BY", embed["description"])
+        self.assertIn("https://creativecommons.org/licenses/", embed["description"])
         self.assertNotIn("footer", embed)
         with self.assertRaises(ValueError):
             payload(rows, env["SITE_URL"])
