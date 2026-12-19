@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-19T11:58:14Z",
+  "updated_at": "2026-12-19T19:30:18Z",
   "articles": [
+    {
+      "id": "c8ee236783dcf8cb9514ef05",
+      "title_en": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced",
+      "summary_en": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short.",
+      "source_url": "https://itsfoss.com/news/session-fold-token-swap/",
+      "category": "security",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-19T13:12:26Z",
+      "expires_at": "2026-12-26T13:12:26Z",
+      "collected_at": "2026-12-19T19:30:18Z",
+      "relevance_score": 43,
+      "image_url": "topics.webp",
+      "title_ar": "تبقى جلسة Messenger المشفرة مجانية لمستخدمي 1.8M، ولكن يتم استبدال رمزها المميز",
+      "summary_ar": "يعمل المطورون الأساسيون لـ Session الآن في Gnosis Guild، مختبر برلين وراء Interfold، بعد أشهر من نقص تمويل الرسول.",
+      "translation": "machine"
+    },
     {
       "id": "7ccde7e8bd96c4c3d1b52d65",
       "title_en": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
@@ -287,24 +305,6 @@
       "image_url": "topics.webp",
       "title_ar": "تتبّع بيانات الهجمات السيبرانية والثغرات الأمنية",
       "summary_ar": "تعرّف إلى بيانات الثغرات الأمنية وما استُغلّ منها في الهجمات، والبرمجيات الضارة وحوادث تسرّب البيانات المُبلغ عنها.",
-      "translation": "edited"
-    },
-    {
-      "id": "f9fb94784d307296f065f5ea",
-      "title_en": "French Organizations Are Chipping in to Build a Jira and Confluence Alternative",
-      "summary_en": "The platform builds on OpenProject and XWiki, and the organizations that fund it will shape its roadmap.",
-      "source_url": "https://itsfoss.com/news/french-organizations-jira-confluence-alternative/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-12T13:22:58Z",
-      "expires_at": "2026-12-19T13:22:58Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "مؤسسات فرنسية تتعاون لبناء بديل لأداتَي Jira وConfluence",
-      "summary_ar": "تعتمد المنصة على مشروعي OpenProject وXWiki، وستسهم الجهات المموّلة في تحديد أولويات تطويرها.",
       "translation": "edited"
     }
   ]
