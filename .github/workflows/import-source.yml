@@ -1,0 +1,22 @@
+name: Restore project source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Verify and restore source files
+        run: |
+          test -f support-squad-source.zip
+          echo "82719b4d1a693e7d520fdbf7c6c5c022199af418dc393665df28af58c4280c5a  support-squad-source.zip" | sha256sum --check
+          unzip -q support-squad-source.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config pipeline public src tests
+          git rm support-squad-source.zip
+          git commit -m "Restore complete Support Squad News source tree"
+          git push origin HEAD:main
