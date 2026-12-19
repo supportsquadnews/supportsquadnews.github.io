@@ -94,7 +94,7 @@ The scheduled workflow runs at the top of every UTC hour. One concurrency group 
 
 In the intended Discord channel, create a webhook under **Integrations**. Store its standard discord.com webhook URL only as the Actions secret above. Never paste it into a file, client variable, issue, screenshot, log or chat. Rotate it immediately if disclosed. Set the enable variable only when delivery is authorized. Disable it to stop delivery.
 
-The first successful scheduled run at or after 18:00 Asia/Riyadh (15:00 UTC) selects up to one previously unseen headline per category. A delayed run can catch up before local midnight. With no new stories there is no message. One branded bilingual embed links to the site and publishers and suppresses mentions. The [webhook](https://docs.discord.com/developers/resources/webhook) is never used by local preview or tests.
+The first successful scheduled run at or after 18:00 Asia/Riyadh (15:00 UTC) selects exactly one highest-ranked previously unseen story when any are eligible. A delayed run can catch up before local midnight. With no new stories there is no message. The branded embed contains separate English and Arabic headline/summary sections, a category-matched thumbnail, publisher attribution, and a final link to the news platform. All mentions are suppressed. The [webhook](https://docs.discord.com/developers/resources/webhook) is never used by local preview or tests.
 
 For at-most-once delivery, the workflow commits the Riyadh date and minimal active IDs in `.github/digest.json` before posting. A failed push stops delivery. A timeout or outage after reservation can miss that day’s digest. Check the channel before manually changing a reservation. There is no blind resend.
 
