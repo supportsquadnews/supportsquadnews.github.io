@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T08:04:05Z",
+  "updated_at": "2026-12-21T18:23:11Z",
   "articles": [
+    {
+      "id": "1fde54191fdcbb2428160682",
+      "title_en": "Could This be the Future of KDE Plasma Desktop?",
+      "summary_en": "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+      "source_url": "https://itsfoss.com/news/kde-oxygen-labs-experiments/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-21T12:57:57Z",
+      "expires_at": "2026-12-28T12:57:57Z",
+      "collected_at": "2026-12-21T18:23:11Z",
+      "relevance_score": 43,
+      "image_url": "topics.webp",
+      "title_ar": "هل يمكن أن يكون هذا هو مستقبل سطح مكتب KDE Plasma؟",
+      "summary_ar": "هناك هذا المشروع الجديد الذي يعيد تصور كدي البلازما ويعطيها نظرة زجاجية.",
+      "translation": "machine"
+    },
     {
       "id": "2b080cbc2640131befe3197a",
       "title_en": "Announcing Flock to Fedora 2027",
@@ -164,6 +182,24 @@
       "translation": "edited"
     },
     {
+      "id": "04df0a08742c90c065a3886a",
+      "title_en": "Polyfill view transitions with view-transitions-mock",
+      "summary_en": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions",
+      "source_url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "category": "dev",
+      "source": "Chrome for Developers",
+      "author": "",
+      "license": "by",
+      "published_at": "2026-12-17T08:00:00Z",
+      "expires_at": "2026-12-24T08:00:00Z",
+      "collected_at": "2026-12-21T18:23:11Z",
+      "relevance_score": 55,
+      "image_url": "topics.webp",
+      "title_ar": "تحولات عرض Polyfill مع view-transitions-mock",
+      "summary_ar": "إدخال طريقة العرض-التحولات-السخرية، بوليفيل غير البصرية لنفس الوثيقة وعنصر-عرض نطاق التحولات",
+      "translation": "machine"
+    },
+    {
       "id": "acc5d5a1c82447781fabf709",
       "title_en": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
       "summary_en": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
@@ -197,24 +233,6 @@
       "image_url": "topics.webp",
       "title_ar": "حافظ على تسجيل الدخول إلى فيدورا من KDE Plasma باستخدام kaccounts-fedora",
       "summary_ar": "يحتاج مشرفو الحزم والعاملون على بنية فيدورا عادة إلى تشغيل kinit وإدخال كلمة مرور ورمز مؤقت قبل استخدام أدواتهم اليومية.",
-      "translation": "edited"
-    },
-    {
-      "id": "91d7dfd4720659852aade412",
-      "title_en": "Kubernetes v1.38: The Lotus of the Heart",
-      "summary_en": "Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features.",
-      "source_url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "category": "dev",
-      "source": "Kubernetes",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-16T00:00:00Z",
-      "expires_at": "2026-12-23T00:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "إصدار Kubernetes 1.38 تحت اسم «لوتس القلب»",
-      "summary_ar": "يتضمن الإصدار 1.38 مزايا جديدة في مراحل مختلفة من التطوير، من الاختبارات الأولية والتجريبية إلى الإصدار المستقر.",
       "translation": "edited"
     },
     {
@@ -305,24 +323,6 @@
       "image_url": "topics.webp",
       "title_ar": "بيان مشترك بشأن موقع sorona.xyz والإبلاغ عن الثغرات",
       "summary_ar": "أفاد الفريق بأنه علم في 10 ديسمبر أن الموقع يقدّم نفسه كقناة للإبلاغ عن ثغرات Kubernetes وetcd ويعرض مكافآت لقاء الإبلاغ عنها.",
-      "translation": "edited"
-    },
-    {
-      "id": "122a10f1c98df911a914d708",
-      "title_en": "Just the Links: Giving You Control Over AI Overviews",
-      "summary_en": "You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing.",
-      "source_url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-      "category": "ai",
-      "source": "EFF",
-      "author": "Lena Cohen, Rory Mir, Alexei Miagkov",
-      "license": "by",
-      "published_at": "2026-12-14T17:00:00Z",
-      "expires_at": "2026-12-21T17:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 53,
-      "image_url": "topics.webp",
-      "title_ar": "إضافة Just the Links تمنحك التحكم في ملخصات الذكاء الاصطناعي",
-      "summary_ar": "أطلقت مؤسسة الحدود الإلكترونية إضافة مجانية للمتصفح تحجب ملخصات الذكاء الاصطناعي في نتائج البحث على جوجل وبينغ.",
       "translation": "edited"
     }
   ]
