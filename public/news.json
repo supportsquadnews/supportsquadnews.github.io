@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:30:18Z",
+  "updated_at": "2026-12-21T01:42:24Z",
   "articles": [
     {
       "id": "c8ee236783dcf8cb9514ef05",
@@ -287,24 +287,6 @@
       "image_url": "topics.webp",
       "title_ar": "إضافة Just the Links تمنحك التحكم في ملخصات الذكاء الاصطناعي",
       "summary_ar": "أطلقت مؤسسة الحدود الإلكترونية إضافة مجانية للمتصفح تحجب ملخصات الذكاء الاصطناعي في نتائج البحث على جوجل وبينغ.",
-      "translation": "edited"
-    },
-    {
-      "id": "70b6f15623d4ab4d181c661f",
-      "title_en": "Tracking data on cyberattacks and security vulnerabilities",
-      "summary_en": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
-      "source_url": "https://ourworldindata.org/cyberattacks",
-      "category": "data",
-      "source": "Our World in Data",
-      "author": "Edouard Mathieu",
-      "license": "by",
-      "published_at": "2026-12-14T00:00:00Z",
-      "expires_at": "2026-12-21T00:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "تتبّع بيانات الهجمات السيبرانية والثغرات الأمنية",
-      "summary_ar": "تعرّف إلى بيانات الثغرات الأمنية وما استُغلّ منها في الهجمات، والبرمجيات الضارة وحوادث تسرّب البيانات المُبلغ عنها.",
       "translation": "edited"
     }
   ]
