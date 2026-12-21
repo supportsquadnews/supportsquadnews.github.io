@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-21T01:42:24Z",
+  "updated_at": "2026-12-21T08:04:05Z",
   "articles": [
+    {
+      "id": "2b080cbc2640131befe3197a",
+      "title_en": "Announcing Flock to Fedora 2027",
+      "summary_en": "Join us in Vienna, Austria on August 29-31, 2027 for Flock to Fedora, Fedora's annual contributor conference.",
+      "source_url": "https://fedoramagazine.org/announcing-flock-to-fedora-2027/",
+      "category": "tech",
+      "source": "Fedora Magazine",
+      "author": "Shaun McCance",
+      "license": "by-sa",
+      "published_at": "2026-12-21T08:00:00Z",
+      "expires_at": "2026-12-28T08:00:00Z",
+      "collected_at": "2026-12-21T08:04:05Z",
+      "relevance_score": 45,
+      "image_url": "topics.webp",
+      "title_ar": "الإعلان عن Flock إلى Fedora 2027",
+      "summary_ar": "انضموا إلينا في فيينا، النمسا في الفترة من 29 إلى 31 أغسطس 2027 لحضور مؤتمر فيدورا للمساهمين السنويين.",
+      "translation": "machine"
+    },
+    {
+      "id": "ec51ff4710c7a26589a2b6a5",
+      "title_en": "Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default",
+      "summary_en": "Valve's Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT.",
+      "source_url": "https://itsfoss.com/news/linux-kernel-7-4-release/",
+      "category": "hardware",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-21T03:51:24Z",
+      "expires_at": "2026-12-28T03:51:24Z",
+      "collected_at": "2026-12-21T08:04:05Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "لينكس نواة 7.4 يجعل من خلال نافذة دمج ضخمة والسفن مع HDMI 2.1 على افتراضيا",
+      "summary_ar": "يتم الآن دعم إطار البخار الخاص بـ Valve أيضًا، وتقوم خوادم Intel TDX بحفظ الذاكرة باستخدام Dynamic PAMT.",
+      "translation": "machine"
+    },
     {
       "id": "c8ee236783dcf8cb9514ef05",
       "title_en": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced",
