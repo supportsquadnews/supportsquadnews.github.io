@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T01:06:45Z",
+  "updated_at": "2026-12-22T08:11:44Z",
   "articles": [
+    {
+      "id": "cfd0b0908fea6f75ed39b095",
+      "title_en": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
+      "summary_en": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears.",
+      "source_url": "https://itsfoss.com/news/document-foundation-statutes-update/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-22T06:10:30Z",
+      "expires_at": "2026-12-29T06:10:30Z",
+      "collected_at": "2026-12-22T08:11:44Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "LibreOffice يقول انها لا تزال مفتوحة المصدر بعد \"مجانا\" صياغة سباركس مخاوف مجانية",
+      "summary_ar": "تبقى LibreOffice مفتوحة المصدر، تقول مؤسسة Document Foundation، بعد أن أثارت الصياغة الجديدة \"مجانًا\" مخاوف مجانية.",
+      "translation": "machine"
+    },
     {
       "id": "62ad306eda92783bdd103e8d",
       "title_en": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
@@ -269,42 +287,6 @@
       "image_url": "topics.webp",
       "title_ar": "تحديث جديد لتوزيعة Slax يتيح تشفير لينكس على ذاكرة USB",
       "summary_ar": "يتيح الإصدار الثالث من Slax 2026.13 تشفير التغييرات المحفوظة على ذاكرة USB، بما فيها الملفات والتطبيقات المثبّتة.",
-      "translation": "edited"
-    },
-    {
-      "id": "39e395aa73851afd884e761c",
-      "title_en": "Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone",
-      "summary_en": "VirtualBox got just four commits in November, all from one Oracle developer, and two longtime engineers appear to have left.",
-      "source_url": "https://itsfoss.com/news/virtualbox-development-slowdown/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-15T09:00:33Z",
-      "expires_at": "2026-12-22T09:00:33Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 43,
-      "image_url": "topics.webp",
-      "title_ar": "تباطؤ تطوير VirtualBox من أوراكل ومغادرة مطوّر بعد 22 عامًا",
-      "summary_ar": "لم يشهد المشروع سوى أربعة تعديلات في نوفمبر نفّذها مطوّر واحد في أوراكل، ويبدو أن اثنين من قدامى مهندسي الفريق قد غادرا.",
-      "translation": "edited"
-    },
-    {
-      "id": "edde3aae747c953787fc9893",
-      "title_en": "What's new in WebGPU (Chrome 157-160)",
-      "summary_en": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
-      "source_url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-      "category": "hardware",
-      "source": "Chrome for Developers",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-15T08:00:00Z",
-      "expires_at": "2026-12-22T08:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 63,
-      "image_url": "topics.webp",
-      "title_ar": "ما الجديد في WebGPU في إصدارات كروم من 157 إلى 160؟",
-      "summary_ar": "تشمل التحديثات عمليات ذرية للقيم الدنيا والعليا بدقة 64 بت، وخيار فرض استخدام محوّل محدد، وإمكانية تعطيل WebGPU في تطبيقات Android WebView.",
       "translation": "edited"
     }
   ]
