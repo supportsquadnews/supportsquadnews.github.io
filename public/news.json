@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T18:23:11Z",
+  "updated_at": "2026-12-22T01:06:45Z",
   "articles": [
+    {
+      "id": "62ad306eda92783bdd103e8d",
+      "title_en": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "summary_en": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy.",
+      "source_url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "category": "dev",
+      "source": "Kubernetes",
+      "author": "",
+      "license": "by",
+      "published_at": "2026-12-21T18:30:00Z",
+      "expires_at": "2026-12-28T18:30:00Z",
+      "collected_at": "2026-12-22T01:06:45Z",
+      "relevance_score": 58,
+      "image_url": "topics.webp",
+      "title_ar": "Kubernetes v1.38: تفضيلات المستخدم kubectl (kuberc) مستقرة الآن",
+      "summary_ar": "لطالما كان Kubernetes صارمًا إلى حد ما عندما يتعلق الأمر بالتوافق مع الإصدارات السابقة. يمكنك أن تقرأ عن ذلك في سياسة انحراف الإصدار أو في سياسة الاستنكار.",
+      "translation": "machine"
+    },
     {
       "id": "1fde54191fdcbb2428160682",
       "title_en": "Could This be the Future of KDE Plasma Desktop?",
@@ -287,42 +305,6 @@
       "image_url": "topics.webp",
       "title_ar": "ما الجديد في WebGPU في إصدارات كروم من 157 إلى 160؟",
       "summary_ar": "تشمل التحديثات عمليات ذرية للقيم الدنيا والعليا بدقة 64 بت، وخيار فرض استخدام محوّل محدد، وإمكانية تعطيل WebGPU في تطبيقات Android WebView.",
-      "translation": "edited"
-    },
-    {
-      "id": "d44ac97a868c63dbce26b8a1",
-      "title_en": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-      "summary_en": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
-      "source_url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-      "category": "dev",
-      "source": "Chrome for Developers",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-15T08:00:00Z",
-      "expires_at": "2026-12-22T08:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 63,
-      "image_url": "topics.webp",
-      "title_ar": "تصحيح أخطاء إضافات كروم باستخدام Puppeteer وأدوات المطورين للوكلاء",
-      "summary_ar": "تتيح المزايا الجديدة محاكاة إجراءات الإضافات وفحص سلوكها خلال جميع مراحل التشغيل.",
-      "translation": "edited"
-    },
-    {
-      "id": "d4f45a687246b5436c110bdc",
-      "title_en": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-      "summary_en": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities.",
-      "source_url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-      "category": "security",
-      "source": "Kubernetes",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-15T00:00:00Z",
-      "expires_at": "2026-12-22T00:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "بيان مشترك بشأن موقع sorona.xyz والإبلاغ عن الثغرات",
-      "summary_ar": "أفاد الفريق بأنه علم في 10 ديسمبر أن الموقع يقدّم نفسه كقناة للإبلاغ عن ثغرات Kubernetes وetcd ويعرض مكافآت لقاء الإبلاغ عنها.",
       "translation": "edited"
     }
   ]
