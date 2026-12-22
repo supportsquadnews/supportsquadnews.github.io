@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T08:11:44Z",
+  "updated_at": "2026-12-22T16:19:16Z",
   "articles": [
+    {
+      "id": "4cec30d054f8ca6ebd3c5bbb",
+      "title_en": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+      "summary_en": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
+      "source_url": "https://itsfoss.com/news/own-your-phone-initiative/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-22T12:31:43Z",
+      "expires_at": "2026-12-29T12:31:43Z",
+      "collected_at": "2026-12-22T16:19:16Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "كدي ينضم إلى حركة \"امتلك هاتفك\" في الاتحاد الأوروبي",
+      "summary_ar": "يريد هاتفك قواعد الاتحاد الأوروبي بشأن فتح محمل الإقلاع والشهادة المفتوحة، على الرغم من أن المبادرة لا تزال في مرحلة الصياغة.",
+      "translation": "machine"
+    },
     {
       "id": "cfd0b0908fea6f75ed39b095",
       "title_en": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
@@ -251,42 +269,6 @@
       "image_url": "topics.webp",
       "title_ar": "تحديثات متجر كروم تشمل الوضع الداكن وتوسيع دعم واجهة API v2",
       "summary_ar": "تشمل التحديثات أيضًا اختيارات المحررين وتعديلات على الخصوصية ودعم المزيد من البلدان.",
-      "translation": "edited"
-    },
-    {
-      "id": "6eea950456b2acd77a34e6d0",
-      "title_en": "Stay logged in to Fedora from KDE Plasma with kaccounts-fedora",
-      "summary_en": "If you maintain packages or work on Fedora infrastructure, your day probably starts the same way.",
-      "source_url": "https://fedoramagazine.org/stay-logged-in-to-fedora-from-kde-plasma-with-kaccounts-fedora/",
-      "category": "tech",
-      "source": "Fedora Magazine",
-      "author": "Onuralp SEZER",
-      "license": "by-sa",
-      "published_at": "2026-12-16T08:00:00Z",
-      "expires_at": "2026-12-23T08:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 45,
-      "image_url": "topics.webp",
-      "title_ar": "حافظ على تسجيل الدخول إلى فيدورا من KDE Plasma باستخدام kaccounts-fedora",
-      "summary_ar": "يحتاج مشرفو الحزم والعاملون على بنية فيدورا عادة إلى تشغيل kinit وإدخال كلمة مرور ورمز مؤقت قبل استخدام أدواتهم اليومية.",
-      "translation": "edited"
-    },
-    {
-      "id": "4ea990bc95b85109e9837cf6",
-      "title_en": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again",
-      "summary_en": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps.",
-      "source_url": "https://itsfoss.com/news/slax-2026-13-release/",
-      "category": "security",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-15T12:39:56Z",
-      "expires_at": "2026-12-22T12:39:56Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 43,
-      "image_url": "topics.webp",
-      "title_ar": "تحديث جديد لتوزيعة Slax يتيح تشفير لينكس على ذاكرة USB",
-      "summary_ar": "يتيح الإصدار الثالث من Slax 2026.13 تشفير التغييرات المحفوظة على ذاكرة USB، بما فيها الملفات والتطبيقات المثبّتة.",
       "translation": "edited"
     }
   ]
