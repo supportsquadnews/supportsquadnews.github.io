@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-23T16:06:36Z",
+  "updated_at": "2026-12-23T21:42:37Z",
   "articles": [
+    {
+      "id": "353fa4bd54d16e51dd7a1c7f",
+      "title_en": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "summary_en": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security.",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "category": "security",
+      "source": "EFF",
+      "author": "Thorin Klosowski",
+      "license": "by",
+      "published_at": "2026-12-23T17:50:27Z",
+      "expires_at": "2026-12-30T17:50:27Z",
+      "collected_at": "2026-12-23T21:42:37Z",
+      "relevance_score": 45,
+      "image_url": "topics.webp",
+      "title_ar": "لقاء اللحظة: الإنترنت الآمن هو إنترنت مجاني",
+      "summary_ar": "حتى لو كنت تولي اهتمامًا نصفًا فقط، فأنت تعلم أن هذا كان عامًا تاريخيًا في أمان الكمبيوتر.",
+      "translation": "machine"
+    },
+    {
+      "id": "1aca3aa11fa8ea8b3b2f8068",
+      "title_en": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+      "summary_en": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not.",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+      "category": "ai",
+      "source": "EFF",
+      "author": "Christian Romero",
+      "license": "by",
+      "published_at": "2026-12-23T16:12:15Z",
+      "expires_at": "2026-12-30T16:12:15Z",
+      "collected_at": "2026-12-23T21:42:37Z",
+      "relevance_score": 53,
+      "image_url": "topics.webp",
+      "title_ar": "⁇ لا يوجد ذكاء اصطناعي نظرة عامة، فقط الروابط، من فضلك ⁇ EFFector 38.23",
+      "summary_ar": "هل سبق لك أن شعرت أنك لم تعد تتحكم في شريط البحث الخاص بك؟ في هذه الأيام، عندما ترسل بحثًا على الويب باستخدام Google أو Bing، يتم عرض ملخص الذكاء الاصطناعي لأول مرة، سواء كنت تريد واحدًا أم لا.",
+      "translation": "machine"
+    },
     {
       "id": "40acf91c27220317e03c07a8",
       "title_en": "Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles",
