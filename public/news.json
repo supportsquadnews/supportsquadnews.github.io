@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T01:52:06Z",
+  "updated_at": "2026-12-23T08:00:36Z",
   "articles": [
+    {
+      "id": "f45a6fb4b7198ba3550b458c",
+      "title_en": "Hosting a Tor onion service with Nginx on Fedora Linux",
+      "summary_en": "While experimenting, I decided to put a site on the Tor network.",
+      "source_url": "https://fedoramagazine.org/hosting-a-tor-onion-service-with-nginx-on-fedora-linux/",
+      "category": "tech",
+      "source": "Fedora Magazine",
+      "author": "Igor Giamoniano",
+      "license": "by-sa",
+      "published_at": "2026-12-23T08:00:00Z",
+      "expires_at": "2026-12-30T08:00:00Z",
+      "collected_at": "2026-12-23T08:00:36Z",
+      "relevance_score": 40,
+      "image_url": "topics.webp",
+      "title_ar": "استضافة خدمة تور البصل مع Nginx على فيدورا لينكس",
+      "summary_ar": "أثناء التجربة، قررت وضع موقع على شبكة Tor.",
+      "translation": "machine"
+    },
     {
       "id": "233ca645f32cde83fef8d422",
       "title_en": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
@@ -182,24 +200,6 @@
       "translation": "edited"
     },
     {
-      "id": "d819c89d1b208d80d55ff4a9",
-      "title_en": "Linux Mint 27 is Here, But Do You Have to Upgrade?",
-      "summary_en": "Linux Mint is the go-to choice for people starting out on Linux as well as power users who like a stable setup.",
-      "source_url": "https://itsfoss.com/news/linux-mint-27-release/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-18T13:44:49Z",
-      "expires_at": "2026-12-25T13:44:49Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 43,
-      "image_url": "topics.webp",
-      "title_ar": "صدور Linux Mint 27، فهل تحتاج إلى الترقية؟",
-      "summary_ar": "يفضّل كثير من المبتدئين في لينكس والمحترفين توزيعة Linux Mint لما توفره من استقرار.",
-      "translation": "edited"
-    },
-    {
       "id": "881b5c33b7c433ef08c7bb81",
       "title_en": "Top of the Charts: our most popular work in 2026",
       "summary_en": "A look back at our most popular charts, articles, data insights, and more this year.",
@@ -272,22 +272,22 @@
       "translation": "edited"
     },
     {
-      "id": "acc5d5a1c82447781fabf709",
-      "title_en": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
-      "summary_en": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
-      "source_url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+      "id": "04df0a08742c90c065a3886a",
+      "title_en": "Polyfill view transitions with view-transitions-mock",
+      "summary_en": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions",
+      "source_url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
       "category": "dev",
       "source": "Chrome for Developers",
       "author": "",
       "license": "by",
-      "published_at": "2026-12-16T08:00:00Z",
-      "expires_at": "2026-12-23T08:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 63,
+      "published_at": "2026-12-17T08:00:00Z",
+      "expires_at": "2026-12-24T08:00:00Z",
+      "collected_at": "2026-12-23T08:00:36Z",
+      "relevance_score": 55,
       "image_url": "topics.webp",
-      "title_ar": "تحديثات متجر كروم تشمل الوضع الداكن وتوسيع دعم واجهة API v2",
-      "summary_ar": "تشمل التحديثات أيضًا اختيارات المحررين وتعديلات على الخصوصية ودعم المزيد من البلدان.",
-      "translation": "edited"
+      "title_ar": "تحولات عرض Polyfill مع view-transitions-mock",
+      "summary_ar": "إدخال طريقة العرض-التحولات-السخرية، بوليفيل غير البصرية لنفس الوثيقة وعنصر-عرض نطاق التحولات",
+      "translation": "machine"
     }
   ]
 }
