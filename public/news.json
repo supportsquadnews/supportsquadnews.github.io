@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T08:00:36Z",
+  "updated_at": "2026-12-23T16:06:36Z",
   "articles": [
+    {
+      "id": "40acf91c27220317e03c07a8",
+      "title_en": "Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles",
+      "summary_en": "Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS.",
+      "source_url": "https://itsfoss.com/news/lf-holiday-deals-26/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Abhishek Prakash",
+      "license": "by-sa",
+      "published_at": "2026-12-23T08:46:00Z",
+      "expires_at": "2026-12-30T08:46:00Z",
+      "collected_at": "2026-12-23T16:06:36Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "يمنحك بيع نهاية العام في Linux Foundation ما يصل إلى 75٪ من حزم الشهادات",
+      "summary_ar": "هل تحصل على شهادة قرار السنة الجديدة؟ حزم Linux Foundation تصل إلى 75٪، بما في ذلك CKA و CKAD و CKS.",
+      "translation": "machine"
+    },
     {
       "id": "f45a6fb4b7198ba3550b458c",
       "title_en": "Hosting a Tor onion service with Nginx on Fedora Linux",
@@ -71,24 +89,6 @@
       "image_url": "topics.webp",
       "title_ar": "كدي ينضم إلى حركة \"امتلك هاتفك\" في الاتحاد الأوروبي",
       "summary_ar": "يريد هاتفك قواعد الاتحاد الأوروبي بشأن فتح محمل الإقلاع والشهادة المفتوحة، على الرغم من أن المبادرة لا تزال في مرحلة الصياغة.",
-      "translation": "machine"
-    },
-    {
-      "id": "cfd0b0908fea6f75ed39b095",
-      "title_en": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
-      "summary_en": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears.",
-      "source_url": "https://itsfoss.com/news/document-foundation-statutes-update/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-22T06:10:30Z",
-      "expires_at": "2026-12-29T06:10:30Z",
-      "collected_at": "2026-12-22T08:11:44Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "LibreOffice يقول انها لا تزال مفتوحة المصدر بعد \"مجانا\" صياغة سباركس مخاوف مجانية",
-      "summary_ar": "تبقى LibreOffice مفتوحة المصدر، تقول مؤسسة Document Foundation، بعد أن أثارت الصياغة الجديدة \"مجانًا\" مخاوف مجانية.",
       "translation": "machine"
     },
     {
