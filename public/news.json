@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:44:06Z",
+  "updated_at": "2026-12-23T01:52:06Z",
   "articles": [
     {
       "id": "233ca645f32cde83fef8d422",
@@ -17,6 +17,24 @@
       "image_url": "topics.webp",
       "title_ar": "القسم 702: تمت الموافقة عليه من جديد ولكن لا يزال بحاجة إلى متطلبات أمر قضائي",
       "summary_ar": "قبل أيام من تأجيله لهذا العام، أقر الكونغرس إعادة تفويض قصير الأجل للمادة 702 من قانون مراقبة الاستخبارات الأجنبية (FISA)، وهو برنامج التجسس الغازي الذي يكتسح رسائل البريد الإلكتروني والنصوص وغيرها.",
+      "translation": "machine"
+    },
+    {
+      "id": "b7535667cc3d507227c8ea8c",
+      "title_en": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "summary_en": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images.",
+      "source_url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "category": "dev",
+      "source": "Kubernetes",
+      "author": "",
+      "license": "by",
+      "published_at": "2026-12-22T18:30:00Z",
+      "expires_at": "2026-12-29T18:30:00Z",
+      "collected_at": "2026-12-23T01:52:06Z",
+      "relevance_score": 58,
+      "image_url": "topics.webp",
+      "title_ar": "Kubernetes v1.38: ملفات تعريف Seccomp من سجلات OCI (ألفا)",
+      "summary_ar": "A seccomp profile يقيد النظام الذي يدعو حاوية يمكن أن تجعل. Kubernetes v1.38 يتيح لـ Pod سحب ملف تعريف seccomb الخاص به من سجل OCI، بنفس الطريقة التي يسحب بها صور الحاوية الخاصة به.",
       "translation": "machine"
     },
     {
@@ -252,24 +270,6 @@
       "title_ar": "توزيعة لينكس جديدة تستخدم الذكاء الاصطناعي لمواجهة الحزم الضارة في AUR",
       "summary_ar": "بعد رصد أكثر من 1500 حزمة ضارة في مستودع Arch في يونيو، أطلق مطورو Pond بديلًا باسم VAUR يستخدم نماذج الذكاء الاصطناعي لفحص الحزم قبل تثبيتها.",
       "translation": "edited"
-    },
-    {
-      "id": "04df0a08742c90c065a3886a",
-      "title_en": "Polyfill view transitions with view-transitions-mock",
-      "summary_en": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions",
-      "source_url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
-      "category": "dev",
-      "source": "Chrome for Developers",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-17T08:00:00Z",
-      "expires_at": "2026-12-24T08:00:00Z",
-      "collected_at": "2026-12-21T18:23:11Z",
-      "relevance_score": 55,
-      "image_url": "topics.webp",
-      "title_ar": "تحولات عرض Polyfill مع view-transitions-mock",
-      "summary_ar": "إدخال طريقة العرض-التحولات-السخرية، بوليفيل غير البصرية لنفس الوثيقة وعنصر-عرض نطاق التحولات",
-      "translation": "machine"
     },
     {
       "id": "acc5d5a1c82447781fabf709",
