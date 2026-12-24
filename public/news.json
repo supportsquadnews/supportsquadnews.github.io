@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:03:22Z",
+  "updated_at": "2026-12-24T16:55:37Z",
   "articles": [
     {
       "id": "2af648a9c09cc5d258fbfdb7",
@@ -305,24 +305,6 @@
       "image_url": "topics.webp",
       "title_ar": "جدولة المهام بحسب عبء العمل تدخل المرحلة التجريبية في Kubernetes 1.38",
       "summary_ar": "تتطلب عمليات تدريب نماذج الذكاء الاصطناعي ومعالجة الدفعات وغيرها من المهام الموزعة أن يتعامل المجدول مع مجموعة من وحدات التشغيل كوحدة واحدة.",
-      "translation": "edited"
-    },
-    {
-      "id": "b242fcf5f8e801aadcf8d2d8",
-      "title_en": "This New Linux Distro \"Solved\" The Malicious AUR Packages Problem With AI",
-      "summary_en": "Arch's AUR was hit by 1,500+ malicious packages in June. Now the makers of Pond have launched VAUR, a drop-in replacement where AI models review packages before you install them.",
-      "source_url": "https://itsfoss.com/news/vaur-aur-alternative/",
-      "category": "security",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-17T10:32:15Z",
-      "expires_at": "2026-12-24T10:32:15Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 43,
-      "image_url": "topics.webp",
-      "title_ar": "توزيعة لينكس جديدة تستخدم الذكاء الاصطناعي لمواجهة الحزم الضارة في AUR",
-      "summary_ar": "بعد رصد أكثر من 1500 حزمة ضارة في مستودع Arch في يونيو، أطلق مطورو Pond بديلًا باسم VAUR يستخدم نماذج الذكاء الاصطناعي لفحص الحزم قبل تثبيتها.",
       "translation": "edited"
     }
   ]
