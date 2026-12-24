@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:55:37Z",
+  "updated_at": "2026-12-24T21:45:41Z",
   "articles": [
     {
       "id": "2af648a9c09cc5d258fbfdb7",
@@ -287,24 +287,6 @@
       "image_url": "topics.webp",
       "title_ar": "مطالبات لجوجل بإتاحة البحث دون ذكاء اصطناعي للجميع، لا للمدارس وحدها",
       "summary_ar": "أعلنت جوجل أنها ستتيح للمدارس اختيار نسخة من أدوات البحث تخلو من مزايا الذكاء الاصطناعي ضمن تسوية مع لجنة التجارة الفيدرالية الأمريكية.",
-      "translation": "edited"
-    },
-    {
-      "id": "2644f8c0adac15a6afa0c47a",
-      "title_en": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-      "summary_en": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit.",
-      "source_url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-      "category": "dev",
-      "source": "Kubernetes",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-17T18:30:00Z",
-      "expires_at": "2026-12-24T18:30:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "جدولة المهام بحسب عبء العمل تدخل المرحلة التجريبية في Kubernetes 1.38",
-      "summary_ar": "تتطلب عمليات تدريب نماذج الذكاء الاصطناعي ومعالجة الدفعات وغيرها من المهام الموزعة أن يتعامل المجدول مع مجموعة من وحدات التشغيل كوحدة واحدة.",
       "translation": "edited"
     }
   ]
