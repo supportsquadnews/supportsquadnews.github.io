@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:45:41Z",
+  "updated_at": "2026-12-25T01:58:50Z",
   "articles": [
     {
       "id": "2af648a9c09cc5d258fbfdb7",
@@ -251,42 +251,6 @@
       "image_url": "topics.webp",
       "title_ar": "طريقة أفضل لتحديد مالك الملفات في وحدات التخزين في Kubernetes 1.38",
       "summary_ar": "انتقلت حقول معرّف مالك الملف (UID) إلى المرحلة التجريبية في وحدات التخزين من أنواع configMap وsecret وdownwardAPI وprojected.",
-      "translation": "edited"
-    },
-    {
-      "id": "881b5c33b7c433ef08c7bb81",
-      "title_en": "Top of the Charts: our most popular work in 2026",
-      "summary_en": "A look back at our most popular charts, articles, data insights, and more this year.",
-      "source_url": "https://ourworldindata.org/top-of-the-charts-2026",
-      "category": "data",
-      "source": "Our World in Data",
-      "author": "Our World in Data team",
-      "license": "by",
-      "published_at": "2026-12-18T00:00:00Z",
-      "expires_at": "2026-12-25T00:00:00Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "أبرز الرسوم البيانية والمقالات لعام 2026",
-      "summary_ar": "يستعرض فريق «عالمنا في بيانات» أكثر الرسوم البيانية والمقالات والتحليلات رواجًا هذا العام.",
-      "translation": "edited"
-    },
-    {
-      "id": "ad07f83f7b595b6083c861b1",
-      "title_en": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "summary_en": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features.",
-      "source_url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "category": "ai",
-      "source": "EFF",
-      "author": "Rory Mir, Lena Cohen",
-      "license": "by",
-      "published_at": "2026-12-17T21:52:28Z",
-      "expires_at": "2026-12-24T21:52:28Z",
-      "collected_at": "2026-12-19T11:58:14Z",
-      "relevance_score": 53,
-      "image_url": "topics.webp",
-      "title_ar": "مطالبات لجوجل بإتاحة البحث دون ذكاء اصطناعي للجميع، لا للمدارس وحدها",
-      "summary_ar": "أعلنت جوجل أنها ستتيح للمدارس اختيار نسخة من أدوات البحث تخلو من مزايا الذكاء الاصطناعي ضمن تسوية مع لجنة التجارة الفيدرالية الأمريكية.",
       "translation": "edited"
     }
   ]
