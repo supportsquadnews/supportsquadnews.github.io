@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T01:58:50Z",
+  "updated_at": "2026-12-25T16:05:59Z",
   "articles": [
+    {
+      "id": "5e559875ae1c829505ac6984",
+      "title_en": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+      "summary_en": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+      "source_url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+      "category": "security",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-25T09:12:00Z",
+      "expires_at": "2027-01-01T09:12:00Z",
+      "collected_at": "2026-12-25T16:05:59Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "من قوانين التحقق من العمر إلى Fortnite: 10 قصص لينكس والمصدر المفتوح التي حددت 2026",
+      "summary_ar": "ما كان عام 2026. لقد رأينا AUR مغمورة بالبرامج الضارة، وتحول فرنسا إلى Linux، و Fortnite قادمة على Linux.",
+      "translation": "machine"
+    },
     {
       "id": "2af648a9c09cc5d258fbfdb7",
       "title_en": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
