@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T21:45:21Z",
+  "updated_at": "2026-12-26T14:38:39Z",
   "articles": [
+    {
+      "id": "c3e9bf612f6eb71b51ce3217",
+      "title_en": "8 Open Source Projects That Were Discontinued in 2026",
+      "summary_en": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+      "source_url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-26T13:00:44Z",
+      "expires_at": "2027-01-02T13:00:44Z",
+      "collected_at": "2026-12-26T14:38:39Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "8 مشاريع مفتوحة المصدر توقفت في عام 2026",
+      "summary_ar": "من MinIO إلى Orion، تم إغلاق كل مشروع من هذه المشاريع أو أرشفته أو تركه دون دعم هذا العام.",
+      "translation": "machine"
+    },
     {
       "id": "928e2b992fcdf51ebf66abec",
       "title_en": "Meeting the Moment: A Global Fight for a Free Internet",
@@ -164,24 +182,6 @@
       "translation": "machine"
     },
     {
-      "id": "4cec30d054f8ca6ebd3c5bbb",
-      "title_en": "KDE Joins the \"Own Your Phone\" Movement in the EU",
-      "summary_en": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
-      "source_url": "https://itsfoss.com/news/own-your-phone-initiative/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-22T12:31:43Z",
-      "expires_at": "2026-12-29T12:31:43Z",
-      "collected_at": "2026-12-22T16:19:16Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "كدي ينضم إلى حركة \"امتلك هاتفك\" في الاتحاد الأوروبي",
-      "summary_ar": "يريد هاتفك قواعد الاتحاد الأوروبي بشأن فتح محمل الإقلاع والشهادة المفتوحة، على الرغم من أن المبادرة لا تزال في مرحلة الصياغة.",
-      "translation": "machine"
-    },
-    {
       "id": "62ad306eda92783bdd103e8d",
       "title_en": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
       "summary_en": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy.",
@@ -251,24 +251,6 @@
       "image_url": "topics.webp",
       "title_ar": "لينكس نواة 7.4 يجعل من خلال نافذة دمج ضخمة والسفن مع HDMI 2.1 على افتراضيا",
       "summary_ar": "يتم الآن دعم إطار البخار الخاص بـ Valve أيضًا، وتقوم خوادم Intel TDX بحفظ الذاكرة باستخدام Dynamic PAMT.",
-      "translation": "machine"
-    },
-    {
-      "id": "c8ee236783dcf8cb9514ef05",
-      "title_en": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced",
-      "summary_en": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short.",
-      "source_url": "https://itsfoss.com/news/session-fold-token-swap/",
-      "category": "security",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-19T13:12:26Z",
-      "expires_at": "2026-12-26T13:12:26Z",
-      "collected_at": "2026-12-19T19:30:18Z",
-      "relevance_score": 43,
-      "image_url": "topics.webp",
-      "title_ar": "تبقى جلسة Messenger المشفرة مجانية لمستخدمي 1.8M، ولكن يتم استبدال رمزها المميز",
-      "summary_ar": "يعمل المطورون الأساسيون لـ Session الآن في Gnosis Guild، مختبر برلين وراء Interfold، بعد أشهر من نقص تمويل الرسول.",
       "translation": "machine"
     }
   ]
