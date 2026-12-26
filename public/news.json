@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-26T14:38:39Z",
+  "updated_at": "2026-12-26T19:13:22Z",
   "articles": [
+    {
+      "id": "8c12046f3fabc73094d8d03c",
+      "title_en": "Meeting the Moment: Reclaiming Control of Your Data",
+      "summary_en": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information.",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+      "category": "security",
+      "source": "EFF",
+      "author": "Hayley Tsukayama, Mario Trujillo",
+      "license": "by",
+      "published_at": "2026-12-26T13:46:05Z",
+      "expires_at": "2027-01-02T13:46:05Z",
+      "collected_at": "2026-12-26T19:13:22Z",
+      "relevance_score": 45,
+      "image_url": "topics.webp",
+      "title_ar": "تلبية اللحظة: استعادة السيطرة على البيانات الخاصة بك",
+      "summary_ar": "ونحن نعلم أن إدارة خصوصيتك يمكن أن يشعر الساحقة في عالم حيث الشركات متعطشة لكل قصاصة من المعلومات الخاصة بك.",
+      "translation": "machine"
+    },
     {
       "id": "c3e9bf612f6eb71b51ce3217",
       "title_en": "8 Open Source Projects That Were Discontinued in 2026",
