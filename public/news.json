@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-26T19:13:22Z",
+  "updated_at": "2026-12-27T17:11:14Z",
   "articles": [
+    {
+      "id": "7ad839bc923c71511b01868b",
+      "title_en": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "summary_en": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data.",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "category": "security",
+      "source": "EFF",
+      "author": "Matthew Guariglia",
+      "license": "by",
+      "published_at": "2026-12-27T11:48:05Z",
+      "expires_at": "2027-01-03T11:48:05Z",
+      "collected_at": "2026-12-27T17:11:14Z",
+      "relevance_score": 53,
+      "image_url": "topics.webp",
+      "title_ar": "لقاء اللحظة: بناء مستقبل بدون مراقبة جماعية",
+      "summary_ar": "نحن نعيش في عالم تقوم فيه الشركات والحكومة باستمرار بجمع معلومات عنا وتطوير طرق جديدة لاستخراج المزيد من بياناتنا.",
+      "translation": "machine"
+    },
     {
       "id": "8c12046f3fabc73094d8d03c",
       "title_en": "Meeting the Moment: Reclaiming Control of Your Data",
@@ -161,24 +179,6 @@
       "image_url": "topics.webp",
       "title_ar": "استضافة خدمة تور البصل مع Nginx على فيدورا لينكس",
       "summary_ar": "أثناء التجربة، قررت وضع موقع على شبكة Tor.",
-      "translation": "machine"
-    },
-    {
-      "id": "233ca645f32cde83fef8d422",
-      "title_en": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "summary_en": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA), the invasive spying program that sweeps up the emails, texts, and other…",
-      "source_url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "category": "security",
-      "source": "EFF",
-      "author": "Matthew Guariglia, India McKinney, Maddie Daly",
-      "license": "by",
-      "published_at": "2026-12-22T21:32:12Z",
-      "expires_at": "2026-12-29T21:32:12Z",
-      "collected_at": "2026-12-22T21:44:06Z",
-      "relevance_score": 40,
-      "image_url": "topics.webp",
-      "title_ar": "القسم 702: تمت الموافقة عليه من جديد ولكن لا يزال بحاجة إلى متطلبات أمر قضائي",
-      "summary_ar": "قبل أيام من تأجيله لهذا العام، أقر الكونغرس إعادة تفويض قصير الأجل للمادة 702 من قانون مراقبة الاستخبارات الأجنبية (FISA)، وهو برنامج التجسس الغازي الذي يكتسح رسائل البريد الإلكتروني والنصوص وغيرها.",
       "translation": "machine"
     },
     {
