@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-27T17:11:14Z",
+  "updated_at": "2026-12-28T09:00:31Z",
   "articles": [
+    {
+      "id": "6c19b21c6ff078261d155a96",
+      "title_en": "Optimize Zram Setup For High RAM Systems ( 8GB RAM)",
+      "summary_en": "Due to recent AI development, memory hardware has become either scarce or expensive. In such a scenario we want to optimize our usage of what we actually have instead of replacing or upgrading.",
+      "source_url": "https://fedoramagazine.org/optimize-zram-setup-for-high-ram-systems-8gb-ram/",
+      "category": "hardware",
+      "source": "Fedora Magazine",
+      "author": "Mateus Rodrigues Costa",
+      "license": "by-sa",
+      "published_at": "2026-12-28T08:00:00Z",
+      "expires_at": "2027-01-04T08:00:00Z",
+      "collected_at": "2026-12-28T09:00:31Z",
+      "relevance_score": 45,
+      "image_url": "topics.webp",
+      "title_ar": "تحسين إعداد Zram لأنظمة ذاكرة الوصول العشوائي عالية (ذاكرة الوصول العشوائي 8GB)",
+      "summary_ar": "نظرًا لتطور الذكاء الاصطناعي مؤخرًا، أصبحت أجهزة الذاكرة إما نادرة أو باهظة الثمن. في مثل هذا السيناريو، نريد تحسين استخدامنا لما لدينا بالفعل بدلاً من استبدال أو ترقية.",
+      "translation": "machine"
+    },
     {
       "id": "7ad839bc923c71511b01868b",
       "title_en": "Meeting the Moment: Building a Future Without Mass Surveillance",
@@ -200,6 +218,24 @@
       "translation": "machine"
     },
     {
+      "id": "4cec30d054f8ca6ebd3c5bbb",
+      "title_en": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+      "summary_en": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
+      "source_url": "https://itsfoss.com/news/own-your-phone-initiative/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-22T12:31:43Z",
+      "expires_at": "2026-12-29T12:31:43Z",
+      "collected_at": "2026-12-28T09:00:31Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "كدي ينضم إلى حركة \"امتلك هاتفك\" في الاتحاد الأوروبي",
+      "summary_ar": "يريد هاتفك قواعد الاتحاد الأوروبي بشأن فتح محمل الإقلاع والشهادة المفتوحة، على الرغم من أن المبادرة لا تزال في مرحلة الصياغة.",
+      "translation": "machine"
+    },
+    {
       "id": "62ad306eda92783bdd103e8d",
       "title_en": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
       "summary_en": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy.",
@@ -233,42 +269,6 @@
       "image_url": "topics.webp",
       "title_ar": "هل يمكن أن يكون هذا هو مستقبل سطح مكتب KDE Plasma؟",
       "summary_ar": "هناك هذا المشروع الجديد الذي يعيد تصور كدي البلازما ويعطيها نظرة زجاجية.",
-      "translation": "machine"
-    },
-    {
-      "id": "2b080cbc2640131befe3197a",
-      "title_en": "Announcing Flock to Fedora 2027",
-      "summary_en": "Join us in Vienna, Austria on August 29-31, 2027 for Flock to Fedora, Fedora's annual contributor conference.",
-      "source_url": "https://fedoramagazine.org/announcing-flock-to-fedora-2027/",
-      "category": "tech",
-      "source": "Fedora Magazine",
-      "author": "Shaun McCance",
-      "license": "by-sa",
-      "published_at": "2026-12-21T08:00:00Z",
-      "expires_at": "2026-12-28T08:00:00Z",
-      "collected_at": "2026-12-21T08:04:05Z",
-      "relevance_score": 45,
-      "image_url": "topics.webp",
-      "title_ar": "الإعلان عن Flock إلى Fedora 2027",
-      "summary_ar": "انضموا إلينا في فيينا، النمسا في الفترة من 29 إلى 31 أغسطس 2027 لحضور مؤتمر فيدورا للمساهمين السنويين.",
-      "translation": "machine"
-    },
-    {
-      "id": "ec51ff4710c7a26589a2b6a5",
-      "title_en": "Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default",
-      "summary_en": "Valve's Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT.",
-      "source_url": "https://itsfoss.com/news/linux-kernel-7-4-release/",
-      "category": "hardware",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-21T03:51:24Z",
-      "expires_at": "2026-12-28T03:51:24Z",
-      "collected_at": "2026-12-21T08:04:05Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "لينكس نواة 7.4 يجعل من خلال نافذة دمج ضخمة والسفن مع HDMI 2.1 على افتراضيا",
-      "summary_ar": "يتم الآن دعم إطار البخار الخاص بـ Valve أيضًا، وتقوم خوادم Intel TDX بحفظ الذاكرة باستخدام Dynamic PAMT.",
       "translation": "machine"
     }
   ]
