@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-28T19:53:05Z",
+  "updated_at": "2026-12-29T10:14:50Z",
   "articles": [
+    {
+      "id": "882c9518267953f935e7c994",
+      "title_en": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding",
+      "summary_en": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on.",
+      "source_url": "https://itsfoss.com/news/linux-man-pages-maintainer-stops-work/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Abhishek Prakash",
+      "license": "by-sa",
+      "published_at": "2026-12-29T09:40:23Z",
+      "expires_at": "2027-01-05T09:40:23Z",
+      "collected_at": "2026-12-29T10:14:50Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "مستقبل لينكس غير مؤكد حيث يتوقف المشرف عن العمل بسبب نقص التمويل",
+      "summary_ar": "من العار على التكنولوجيا الكبيرة أنها يمكن أن تحقق المليارات من لينكس ولكنها لن تساعد في مشروع مجتمع صفحات لينكس الذي يعتمد عليه الجميع.",
+      "translation": "machine"
+    },
     {
       "id": "cf583e3de43b9bf251ee546a",
       "title_en": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
@@ -269,24 +287,6 @@
       "image_url": "topics.webp",
       "title_ar": "Kubernetes v1.38: ملفات تعريف Seccomp من سجلات OCI (ألفا)",
       "summary_ar": "A seccomp profile يقيد النظام الذي يدعو حاوية يمكن أن تجعل. Kubernetes v1.38 يتيح لـ Pod سحب ملف تعريف seccomb الخاص به من سجل OCI، بنفس الطريقة التي يسحب بها صور الحاوية الخاصة به.",
-      "translation": "machine"
-    },
-    {
-      "id": "4cec30d054f8ca6ebd3c5bbb",
-      "title_en": "KDE Joins the \"Own Your Phone\" Movement in the EU",
-      "summary_en": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
-      "source_url": "https://itsfoss.com/news/own-your-phone-initiative/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-22T12:31:43Z",
-      "expires_at": "2026-12-29T12:31:43Z",
-      "collected_at": "2026-12-28T09:00:31Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "كدي ينضم إلى حركة \"امتلك هاتفك\" في الاتحاد الأوروبي",
-      "summary_ar": "يريد هاتفك قواعد الاتحاد الأوروبي بشأن فتح محمل الإقلاع والشهادة المفتوحة، على الرغم من أن المبادرة لا تزال في مرحلة الصياغة.",
       "translation": "machine"
     }
   ]
