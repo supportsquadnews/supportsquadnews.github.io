@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T00:00:39Z",
+  "updated_at": "2026-12-30T07:29:17Z",
   "articles": [
+    {
+      "id": "9436e1416a69b4a056bd54eb",
+      "title_en": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "summary_en": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd.",
+      "source_url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "category": "dev",
+      "source": "Kubernetes",
+      "author": "",
+      "license": "by",
+      "published_at": "2026-12-29T18:30:00Z",
+      "expires_at": "2027-01-05T18:30:00Z",
+      "collected_at": "2026-12-30T07:29:17Z",
+      "relevance_score": 58,
+      "image_url": "topics.webp",
+      "title_ar": "Kubernetes v1.38: توسيع خادم API كتابة الإنتاجية عن طريق قطع المخصصات",
+      "summary_ar": "عندما يتباطأ عنقود كوبيرنيتيس كبير، عادة ما يتحمل الخد اللوم. ومع ذلك، لم يكن هذا هو الحال لسنوات عديدة حيث توقف كوبيرنيتيس عن طلب قراءات متعددة جيجابايت غير مجزأة من الخد.",
+      "translation": "machine"
+    },
     {
       "id": "882c9518267953f935e7c994",
       "title_en": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding",
