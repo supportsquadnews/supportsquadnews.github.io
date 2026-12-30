@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:14:50Z",
+  "updated_at": "2026-12-30T00:00:39Z",
   "articles": [
     {
       "id": "882c9518267953f935e7c994",
@@ -269,24 +269,6 @@
       "image_url": "topics.webp",
       "title_ar": "استضافة خدمة تور البصل مع Nginx على فيدورا لينكس",
       "summary_ar": "أثناء التجربة، قررت وضع موقع على شبكة Tor.",
-      "translation": "machine"
-    },
-    {
-      "id": "b7535667cc3d507227c8ea8c",
-      "title_en": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-      "summary_en": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images.",
-      "source_url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-      "category": "dev",
-      "source": "Kubernetes",
-      "author": "",
-      "license": "by",
-      "published_at": "2026-12-22T18:30:00Z",
-      "expires_at": "2026-12-29T18:30:00Z",
-      "collected_at": "2026-12-23T01:52:06Z",
-      "relevance_score": 58,
-      "image_url": "topics.webp",
-      "title_ar": "Kubernetes v1.38: ملفات تعريف Seccomp من سجلات OCI (ألفا)",
-      "summary_ar": "A seccomp profile يقيد النظام الذي يدعو حاوية يمكن أن تجعل. Kubernetes v1.38 يتيح لـ Pod سحب ملف تعريف seccomb الخاص به من سجل OCI، بنفس الطريقة التي يسحب بها صور الحاوية الخاصة به.",
       "translation": "machine"
     }
   ]
