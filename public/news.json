@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T07:29:17Z",
+  "updated_at": "2026-12-30T15:39:20Z",
   "articles": [
+    {
+      "id": "828d2f0d31465c1a1fcf7746",
+      "title_en": "9 Linux Distros That Made It Big in 2026",
+      "summary_en": "2026 was almost the year of Linux on the desktop. Here are the distros that got the most eyeballs.",
+      "source_url": "https://itsfoss.com/news/linux-distros-2026/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2026-12-30T09:14:00Z",
+      "expires_at": "2027-01-06T09:14:00Z",
+      "collected_at": "2026-12-30T15:39:20Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "9 توزيعات لينكس التي جعلتها كبيرة في عام 2026",
+      "summary_ar": "2026 كان تقريبا عام لينكس على سطح المكتب. وهنا التوزيعات التي حصلت على معظم مقل العيون.",
+      "translation": "machine"
+    },
     {
       "id": "9436e1416a69b4a056bd54eb",
       "title_en": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
@@ -251,42 +269,6 @@
       "image_url": "topics.webp",
       "title_ar": "⁇ لا يوجد ذكاء اصطناعي نظرة عامة، فقط الروابط، من فضلك ⁇ EFFector 38.23",
       "summary_ar": "هل سبق لك أن شعرت أنك لم تعد تتحكم في شريط البحث الخاص بك؟ في هذه الأيام، عندما ترسل بحثًا على الويب باستخدام Google أو Bing، يتم عرض ملخص الذكاء الاصطناعي لأول مرة، سواء كنت تريد واحدًا أم لا.",
-      "translation": "machine"
-    },
-    {
-      "id": "40acf91c27220317e03c07a8",
-      "title_en": "Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles",
-      "summary_en": "Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS.",
-      "source_url": "https://itsfoss.com/news/lf-holiday-deals-26/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Abhishek Prakash",
-      "license": "by-sa",
-      "published_at": "2026-12-23T08:46:00Z",
-      "expires_at": "2026-12-30T08:46:00Z",
-      "collected_at": "2026-12-23T16:06:36Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "يمنحك بيع نهاية العام في Linux Foundation ما يصل إلى 75٪ من حزم الشهادات",
-      "summary_ar": "هل تحصل على شهادة قرار السنة الجديدة؟ حزم Linux Foundation تصل إلى 75٪، بما في ذلك CKA و CKAD و CKS.",
-      "translation": "machine"
-    },
-    {
-      "id": "f45a6fb4b7198ba3550b458c",
-      "title_en": "Hosting a Tor onion service with Nginx on Fedora Linux",
-      "summary_en": "While experimenting, I decided to put a site on the Tor network.",
-      "source_url": "https://fedoramagazine.org/hosting-a-tor-onion-service-with-nginx-on-fedora-linux/",
-      "category": "tech",
-      "source": "Fedora Magazine",
-      "author": "Igor Giamoniano",
-      "license": "by-sa",
-      "published_at": "2026-12-23T08:00:00Z",
-      "expires_at": "2026-12-30T08:00:00Z",
-      "collected_at": "2026-12-23T08:00:36Z",
-      "relevance_score": 40,
-      "image_url": "topics.webp",
-      "title_ar": "استضافة خدمة تور البصل مع Nginx على فيدورا لينكس",
-      "summary_ar": "أثناء التجربة، قررت وضع موقع على شبكة Tor.",
       "translation": "machine"
     }
   ]
