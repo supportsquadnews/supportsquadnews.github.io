@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T03:28:35Z",
+  "updated_at": "2027-01-01T11:58:28Z",
   "articles": [
+    {
+      "id": "1f02ce692f41e39f3733fd7c",
+      "title_en": "15 Rising Linux Distros to Watch Out For in 2027",
+      "summary_en": "From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027.",
+      "source_url": "https://itsfoss.com/news/rising-distros-watch-2027/",
+      "category": "tech",
+      "source": "It's FOSS",
+      "author": "Sourav Rudra",
+      "license": "by-sa",
+      "published_at": "2027-01-01T08:00:18Z",
+      "expires_at": "2027-01-08T08:00:18Z",
+      "collected_at": "2027-01-01T11:58:28Z",
+      "relevance_score": 35,
+      "image_url": "topics.webp",
+      "title_ar": "15 ارتفاع توزيعات لينكس لمشاهدة في عام 2027",
+      "summary_ar": "من القادمين الجدد الطموحين إلى أجهزة سطح المكتب التجريبية التي تستكشف اتجاهات جديدة، تستحق توزيعات Linux هذه اهتمامك في عام 2027.",
+      "translation": "machine"
+    },
     {
       "id": "96d2bf0f8692ad9a6678443f",
       "title_en": "Kubernetes v1.38: Reporting Node Drain Progress",
@@ -200,24 +218,6 @@
       "translation": "machine"
     },
     {
-      "id": "c3e9bf612f6eb71b51ce3217",
-      "title_en": "8 Open Source Projects That Were Discontinued in 2026",
-      "summary_en": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
-      "source_url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
-      "category": "tech",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-26T13:00:44Z",
-      "expires_at": "2027-01-02T13:00:44Z",
-      "collected_at": "2026-12-26T14:38:39Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "8 مشاريع مفتوحة المصدر توقفت في عام 2026",
-      "summary_ar": "من MinIO إلى Orion، تم إغلاق كل مشروع من هذه المشاريع أو أرشفته أو تركه دون دعم هذا العام.",
-      "translation": "machine"
-    },
-    {
       "id": "928e2b992fcdf51ebf66abec",
       "title_en": "Meeting the Moment: A Global Fight for a Free Internet",
       "summary_en": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks.",
@@ -233,24 +233,6 @@
       "image_url": "topics.webp",
       "title_ar": "لقاء اللحظة: معركة عالمية من أجل إنترنت مجاني",
       "summary_ar": "الإنترنت عالمي، وكذلك عمل EFF في الدفاع عن حقوق الناس في العصر الرقمي. حرية التعبير والخصوصية الرقمية ليست امتيازات إقليمية.",
-      "translation": "machine"
-    },
-    {
-      "id": "5e559875ae1c829505ac6984",
-      "title_en": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
-      "summary_en": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
-      "source_url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
-      "category": "security",
-      "source": "It's FOSS",
-      "author": "Sourav Rudra",
-      "license": "by-sa",
-      "published_at": "2026-12-25T09:12:00Z",
-      "expires_at": "2027-01-01T09:12:00Z",
-      "collected_at": "2026-12-25T16:05:59Z",
-      "relevance_score": 35,
-      "image_url": "topics.webp",
-      "title_ar": "من قوانين التحقق من العمر إلى Fortnite: 10 قصص لينكس والمصدر المفتوح التي حددت 2026",
-      "summary_ar": "ما كان عام 2026. لقد رأينا AUR مغمورة بالبرامج الضارة، وتحول فرنسا إلى Linux، و Fortnite قادمة على Linux.",
       "translation": "machine"
     }
   ]
