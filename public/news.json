@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:58:28Z",
+  "updated_at": "2027-01-01T19:27:55Z",
   "articles": [
     {
       "id": "1f02ce692f41e39f3733fd7c",
@@ -215,24 +215,6 @@
       "image_url": "topics.webp",
       "title_ar": "تلبية اللحظة: استعادة السيطرة على البيانات الخاصة بك",
       "summary_ar": "ونحن نعلم أن إدارة خصوصيتك يمكن أن يشعر الساحقة في عالم حيث الشركات متعطشة لكل قصاصة من المعلومات الخاصة بك.",
-      "translation": "machine"
-    },
-    {
-      "id": "928e2b992fcdf51ebf66abec",
-      "title_en": "Meeting the Moment: A Global Fight for a Free Internet",
-      "summary_en": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks.",
-      "source_url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-      "category": "security",
-      "source": "EFF",
-      "author": "Paige Collings, Jillian C. York",
-      "license": "by",
-      "published_at": "2026-12-25T17:01:59Z",
-      "expires_at": "2027-01-01T17:01:59Z",
-      "collected_at": "2026-12-25T21:45:21Z",
-      "relevance_score": 45,
-      "image_url": "topics.webp",
-      "title_ar": "لقاء اللحظة: معركة عالمية من أجل إنترنت مجاني",
-      "summary_ar": "الإنترنت عالمي، وكذلك عمل EFF في الدفاع عن حقوق الناس في العصر الرقمي. حرية التعبير والخصوصية الرقمية ليست امتيازات إقليمية.",
       "translation": "machine"
     }
   ]
